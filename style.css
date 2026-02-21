@@ -1,0 +1,174 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    background-color: #f4f6f9;
+}
+
+/* CONTENEUR PRINCIPAL */
+#app {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVIGATION */
+nav {
+    background: #1e293b;
+    padding: 15px 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center; /* centre horizontalement les liens */
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+}
+
+/* SUB-MENU */
+.sub-menu {
+    display: none;
+    margin-top: 10px;
+    background: #1e293b;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.sub-menu.active {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.sub-menu a {
+    color: #38bdf8;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1; /* permet de pousser le footer en bas */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centre horizontalement les sections */
+    gap: 20px;
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center; /* centre le texte */
+}
+
+.section.active {
+    display: block;
+}
+
+/* COUNTER */
+.counter button {
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.counter button:hover {
+    background: #1d4ed8;
+}
+
+/* FORMULAIRE */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto; /* centre le formulaire */
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* CARDS POUR ETUDIANTS */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* STATISTIQUES */
+.stats {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+/* LOADING */
+.loading {
+    font-weight: bold;
+    color: #2563eb;
+    margin: 20px 0;
+}
+
+/* FOOTER */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
